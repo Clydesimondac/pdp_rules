@@ -14,3 +14,7 @@ resourcePolicy:
     - actions: ["open_vault"]
       effect: EFFECT_ALLOW
       roles: ["manager"]
+
+    - actions: ["grabs_at_vault"]
+      effect: EFFECT_ALLOW
+      roles: ["owner"]
