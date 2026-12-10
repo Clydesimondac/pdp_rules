@@ -1,0 +1,16 @@
+apiVersion: api.cerbos.dev/v1
+resourcePolicy:
+  version: default
+  resource: door
+  rules:
+    - actions: ["open_lobby"]
+      effect: EFFECT_ALLOW
+      roles: ["visitor", "staff", "manager"]
+
+    - actions: ["open_office"]
+      effect: EFFECT_ALLOW
+      roles: ["staff", "manager"]
+
+    - actions: ["open_vault"]
+      effect: EFFECT_ALLOW
+      roles: ["manager"]
