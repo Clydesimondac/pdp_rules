@@ -9,11 +9,11 @@ resourcePolicy:
 
     - actions: ["open_office"]
       effect: EFFECT_ALLOW
-      roles: ["staff", "manager"]
+      roles: ["owner", "staff", "manager"]
 
     - actions: ["open_vault"]
       effect: EFFECT_ALLOW
-      roles: ["manager"]
+      roles: ["owner", "staff", "manager"]
 
     - actions: ["grabs_at_vault"]
       effect: EFFECT_ALLOW
