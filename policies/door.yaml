@@ -1,20 +1,16 @@
 apiVersion: api.cerbos.dev/v1
 resourcePolicy:
   version: default
-  resource: door
+  resource: report
   rules:
-    - actions: ["open_lobby"]
+    - actions: ["read"]
       effect: EFFECT_ALLOW
-      roles: ["visitor", "staff", "manager"]
+      roles: ["staff", "manager", "owner"]
 
-    - actions: ["open_office"]
+    - actions: ["update"]
       effect: EFFECT_ALLOW
-      roles: ["owner", "staff", "manager"]
+      roles: ["manager", "owner"]
 
-    - actions: ["open_vault"]
-      effect: EFFECT_ALLOW
-      roles: ["owner", "staff", "manager"]
-
-    - actions: ["grabs_at_vault"]
+    - actions: ["delete"]
       effect: EFFECT_ALLOW
       roles: ["owner"]
